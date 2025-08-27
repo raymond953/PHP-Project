@@ -1,0 +1,35 @@
+.header { 
+background-color: black;
+color: white;
+justify-content:space-around;
+display: flex;
+gap:50px;
+}
+
+a {
+    list-style: none;
+    color:white;
+    display: inline;
+    justify-content:space-around;
+}
+.blog-data{
+display: grid;
+padding: 15px;
+max-width: 1100px;
+border: 1px solid #ddd;
+margin: 10px;
+color: white;
+background-color: black;
+}
+body{
+    background-color: gray;
+}
+.footer{
+background-color: black;
+color: white;
+display: flex;
+justify-content: center;
+text-align: center;
+align-items: center;
+}
+    
